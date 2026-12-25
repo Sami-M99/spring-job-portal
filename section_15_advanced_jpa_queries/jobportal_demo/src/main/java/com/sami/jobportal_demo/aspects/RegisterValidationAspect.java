@@ -1,6 +1,7 @@
 package com.sami.jobportal_demo.aspects;
 
 import com.sami.jobportal_demo.auth.dto.RegisterRequestDto;
+import com.sami.jobportal_demo.exception.RegistrationValidationException;
 import com.sami.jobportal_demo.user.entity.JobPortalUser;
 import com.sami.jobportal_demo.user.repository.JobPortalUserRepository;
 import lombok.RequiredArgsConstructor;
